@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Editor / AI tooling
+.claude/
+
+# Training logs / temp
+lightning_logs/
+.pt_tmp/
+
+# Local git history backup (from nested repo)
+.git_backup/
+
+# Model / checkpoint artifacts (建议用 Git LFS；如需提交可删除这些规则)
+*.pth
+*.ckpt
+*.sav
+*.pkl
+*.joblib
+*.save
+

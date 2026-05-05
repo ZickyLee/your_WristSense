@@ -1,0 +1,7 @@
+,Pred_ccw_circle,Pred_cw_circle,Pred_down,Pred_left,Pred_right,Pred_up
+True_ccw_circle,6,5,0,10,0,0
+True_cw_circle,3,7,0,4,6,0
+True_down,0,1,14,0,5,1
+True_left,6,2,0,11,1,0
+True_right,3,0,0,4,15,0
+True_up,0,2,0,0,2,18

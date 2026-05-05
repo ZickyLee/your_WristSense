@@ -1,0 +1,40 @@
+{
+    "model_type": "SVM",
+    "model_params": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "gamma": "scale",
+        "probability": true,
+        "random_state": 42,
+        "cache_size": 500
+    },
+    "model_attributes": {
+        "n_support_": [
+            19,
+            20,
+            14,
+            19,
+            18,
+            16
+        ],
+        "support_vectors_count": 106,
+        "classes_": [
+            "ccw_circle",
+            "cw_circle",
+            "down",
+            "left",
+            "right",
+            "up"
+        ],
+        "n_features_in_": 128,
+        "shape_fit_": [
+            120,
+            128
+        ]
+    },
+    "scaler_params": {
+        "n_features_in_": 128,
+        "with_mean": true,
+        "with_std": true
+    }
+}
